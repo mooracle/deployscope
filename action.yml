@@ -1,4 +1,4 @@
-name: deployscope
+name: Deployment Horoscope
 description: Gate deployments on planetary positions, a tarot spread and an I Ching hexagram. Fails the job when the omens are bad.
 author: mooracle
 branding:
